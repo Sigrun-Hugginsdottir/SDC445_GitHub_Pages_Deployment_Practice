@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/levitt-github-app/static/css/main.f855e6bc.css",
-    "main.js": "/levitt-github-app/static/js/main.361d0681.js",
-    "static/js/453.c860339f.chunk.js": "/levitt-github-app/static/js/453.c860339f.chunk.js",
-    "static/media/logo.svg": "/levitt-github-app/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
-    "index.html": "/levitt-github-app/index.html",
-    "main.f855e6bc.css.map": "/levitt-github-app/static/css/main.f855e6bc.css.map",
-    "main.361d0681.js.map": "/levitt-github-app/static/js/main.361d0681.js.map",
-    "453.c860339f.chunk.js.map": "/levitt-github-app/static/js/453.c860339f.chunk.js.map"
+    "main.css": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/static/css/main.f855e6bc.css",
+    "main.js": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/static/js/main.797c572b.js",
+    "static/js/453.c860339f.chunk.js": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/static/js/453.c860339f.chunk.js",
+    "static/media/logo.svg": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/index.html",
+    "main.f855e6bc.css.map": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/static/css/main.f855e6bc.css.map",
+    "main.797c572b.js.map": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/static/js/main.797c572b.js.map",
+    "453.c860339f.chunk.js.map": "/sigrun-hugginsdottir.github.io/SDC445_GitHub_Pages_Deployment_Practice/static/js/453.c860339f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.361d0681.js"
+    "static/js/main.797c572b.js"
   ]
 }
